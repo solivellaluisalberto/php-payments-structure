@@ -258,25 +258,25 @@
             <h2>🏗️ Arquitectura</h2>
             <div class="grid">
                 <div class="card">
-                    <h3>DTOs</h3>
+                    <h3>📦 DTOs</h3>
                     <ul style="color: #666; line-height: 2;">
                         <li>✓ PaymentRequest</li>
                         <li>✓ PaymentResponse</li>
                         <li>✓ PaymentResult</li>
-                        <li>✓ PaymentType</li>
                     </ul>
                 </div>
                 <div class="card">
-                    <h3>Services</h3>
+                    <h3>⚙️ Services</h3>
                     <ul style="color: #666; line-height: 2;">
                         <li>✓ PaymentGateway (interface)</li>
+                        <li>✓ PaymentManager (factory)</li>
                         <li>✓ StripePaymentService</li>
                         <li>✓ RedsysPaymentService</li>
-                        <li>✓ PaymentManager</li>
+                        <li>✓ PayPalPaymentService</li>
                     </ul>
                 </div>
                 <div class="card">
-                    <h3>Enums</h3>
+                    <h3>🏷️ Enums</h3>
                     <ul style="color: #666; line-height: 2;">
                         <li>✓ PaymentProvider</li>
                         <li>✓ PaymentMethod</li>
@@ -284,6 +284,12 @@
                         <li>✓ PaymentType</li>
                     </ul>
                 </div>
+            </div>
+            
+            <div style="margin-top: 20px; padding: 15px; background: #f8f9fa; border-radius: 8px; border-left: 4px solid #4CAF50;">
+                <strong>💡 Patrón Strategy:</strong> Cada proveedor implementa <code>PaymentGateway</code> con su lógica específica.<br>
+                <strong>🏭 Factory Pattern:</strong> <code>PaymentManager</code> crea y cachea las instancias de servicios.<br>
+                <strong>💉 Dependency Injection:</strong> Configuración desde <code>.env</code> inyectada en constructores.
             </div>
         </div>
 
