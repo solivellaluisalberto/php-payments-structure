@@ -1,0 +1,116 @@
+# 🔒 Archivos Sensibles - NUNCA SUBIR
+config.php
+.env
+.env.local
+.env.production
+*.pem
+*.key
+*.crt
+
+# 🔑 Claves y Credenciales
+secrets/
+credentials/
+keys/
+certificates/
+
+# 📦 Composer
+/vendor/
+composer.lock
+
+# 🗃️ Logs
+*.log
+logs/
+PayPal.log
+stripe.log
+redsys.log
+
+# 🖥️ IDEs y Editores
+.idea/
+.vscode/
+.vs/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# 📁 Archivos de Sistema
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# 🧪 Testing
+/phpunit.xml
+/phpunit.result.cache
+/.phpunit.cache
+/coverage/
+/tests/_output/
+*.cache
+
+# 🚀 Deployment
+/deploy.php
+/deploy/
+.deploy/
+
+# 📊 Bases de Datos
+*.sql
+*.sqlite
+*.db
+/database/
+/backups/
+
+# 📝 Temporales
+/tmp/
+/temp/
+/cache/
+*.tmp
+*.temp
+*.bak
+*.backup
+
+# 🖼️ Assets compilados (si usas build tools)
+/node_modules/
+/dist/
+/build/
+package-lock.json
+yarn.lock
+
+# 🔧 PHP específico
+.php_cs.cache
+.phpunit.result.cache
+.psalm/
+.phpstan/
+
+# 📸 Archivos subidos por usuarios (ejemplo)
+/uploads/
+/storage/
+
+# 🎯 Archivos de debug
+/debug/
+debug.log
+error.log
+php_errors.log
+
+# 📧 Emails de test
+/mails/
+/emails/
+
+# 🔐 Stripe
+stripe_*.json
+
+# 💳 PayPal
+paypal_*.json
+
+# 🏦 Redsys
+redsys_*.json
+
+# ⚙️ Configuración local
+config.local.php
+settings.local.php
+parameters.local.yml
+

@@ -1,0 +1,18 @@
+{
+    "name": "luisalbertomurciasolivella/payments",
+    "autoload": {
+        "psr-4": {
+            "Luisalbertomurciasolivella\\Payments\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Alberto"
+        }
+    ],
+    "require": {
+        "sermepa/sermepa": "^1.5",
+        "stripe/stripe-php": "^19.0",
+        "paypal/paypal-checkout-sdk": "^1.0"
+    }
+}
